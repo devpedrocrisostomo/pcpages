@@ -90,12 +90,12 @@ export default function Home() {
       <ul className="work">{work.map(w => <li key={w.name}><a href={w.url} target="_blank" rel="noopener noreferrer"><span className="work-name">{w.name}</span><span className="work-what">{w.what}</span><Arrow size={30} className="work-arrow" /></a></li>)}</ul>
 
       <div className="ex-head" id="exemplos"><h3>Exemplos por nicho</h3><p>Páginas de demonstração com marcas fictícias, para você ver como ficaria a do seu ramo.</p></div>
-      <ul className="ex-cards">{exemplos.map(e => <li key={e.slug}><Link href={`/exemplos/${e.slug}`} style={{ '--ex-bg': e.bg, '--ex-fg': e.fg, '--ex-ac': e.accent } as React.CSSProperties}>
+      <ul className="ex-cards">{exemplos.map(e => <li key={e.slug}><a href={e.url} target="_blank" rel="noopener noreferrer" style={{ '--ex-bg': e.bg, '--ex-fg': e.fg, '--ex-ac': e.accent } as React.CSSProperties}>
         <span className="ex-prev" aria-hidden="true"><i /><b>{e.brand}</b><u /><u /><em /></span>
         <span className="ex-niche">{e.niche}</span>
         <span className="ex-what">{e.what}</span>
         <span className="ex-open">Ver a página <Arrow size={16} /></span>
-      </Link></li>)}</ul>
+      </a></li>)}</ul>
     </div></section>
 
     <section className="block"><div className="wrap">
