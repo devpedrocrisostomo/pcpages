@@ -1,6 +1,6 @@
-# PC Solutions
+# PC PAGES
 
-Site institucional responsivo da PC Solutions, com Pedro Crisóstomo como Founder & CEO / IT Consultant. Next.js 15 e TypeScript. Identidade em grafite, marfim e verde-lima, monograma PC, escultura WebGL com Three.js, React Three Fiber e Drei, menu móvel e perguntas frequentes acessíveis. A cena é carregada separadamente, permite pausar o movimento e interrompe a animação fora da tela ou com a aba oculta. Sem WebGL ou com movimento reduzido, uma escultura CSS substitui a cena. Os previews dos projetos são representações ilustrativas, identificadas no site.
+Site institucional responsivo da PC PAGES, com Pedro Crisóstomo como Founder & CEO / IT Consultant. Next.js 15 e TypeScript. Identidade em grafite, marfim e verde-lima, monograma PC, escultura WebGL com Three.js, React Three Fiber e Drei, menu móvel e perguntas frequentes acessíveis. A cena é carregada separadamente, permite pausar o movimento e interrompe a animação fora da tela ou com a aba oculta. Sem WebGL ou com movimento reduzido, uma escultura CSS substitui a cena. Os previews dos projetos são representações ilustrativas, identificadas no site.
 
 ## Desenvolvimento
 
