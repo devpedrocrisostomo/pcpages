@@ -1,0 +1,90 @@
+.ex-odo{--o-ink:#0B3B3C;--o-teal:#12A39A;--o-teal-d:#0C857D;--o-mint:#E6F4F3;--o-sand:#FBF8F3;--o-mute:#4F6B6B;--o-line:#D3E6E4;
+  background:#fff;color:var(--o-ink);font-family:var(--f-odo),system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:clip}
+.ex-odo *{box-sizing:border-box}
+.ex-odo h1,.ex-odo h2,.ex-odo h3,.ex-odo p,.ex-odo ul,.ex-odo ol,.ex-odo dl,.ex-odo dd,.ex-odo figure,.ex-odo blockquote{margin:0}
+.ex-odo h1,.ex-odo h2,.ex-odo h3{font-weight:800;letter-spacing:-.025em;line-height:1.1}
+.ex-odo ul,.ex-odo ol{list-style:none;padding:0}
+.ex-odo a{color:inherit;text-decoration:none}
+.ex-odo a:focus-visible,.ex-odo summary:focus-visible{outline:3px solid var(--o-teal);outline-offset:3px;border-radius:8px}
+.ex-odo [id]{scroll-margin-top:120px}
+.odo-wrap{width:min(1140px,calc(100% - 40px));margin-inline:auto}
+.odo-btn{display:inline-flex;align-items:center;gap:10px;background:var(--o-teal);color:#fff!important;font-weight:700;padding:17px 26px;border-radius:999px;box-shadow:0 10px 24px -10px #12a39a99;transition:background .2s,transform .2s}
+.odo-btn:hover{background:var(--o-teal-d);transform:translateY(-2px)}
+.odo-btn-sm{padding:10px 18px;font-size:15px;box-shadow:none}
+.odo-btn-light{background:#fff;color:var(--o-ink)!important;box-shadow:none}
+.odo-btn-light:hover{background:var(--o-mint)}
+.odo-top{position:sticky;top:44px;z-index:40;background:#ffffffeb;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--o-line)}
+.odo-top-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:64px}
+.odo-logo{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.odo-logo svg{width:30px;height:30px;fill:none;stroke:var(--o-teal);stroke-width:3;stroke-linecap:round}
+.odo-top nav{display:flex;gap:28px;font-size:15px;color:var(--o-mute);font-weight:500}
+.odo-top nav a:hover{color:var(--o-ink)}
+.odo-hero{background:linear-gradient(180deg,var(--o-mint),#fff);padding:72px 0 88px}
+.odo-hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.odo-kicker{font-size:14px;font-weight:700;color:var(--o-teal-d);text-transform:uppercase;letter-spacing:.08em;margin-bottom:16px}
+.odo-hero h1{font-size:clamp(38px,5.4vw,64px);margin-bottom:22px}
+.odo-lead{font-size:19px;color:var(--o-mute);max-width:32em;margin-bottom:32px}
+.odo-chips{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:15px;color:var(--o-mute)}
+.odo-chips li{display:inline-flex;align-items:center;gap:6px}
+.odo-chips svg{color:var(--o-teal)}
+.odo-art{position:relative;aspect-ratio:1;max-width:460px;width:100%;justify-self:center}
+.odo-circle{position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#bfe6e2 70%);box-shadow:inset 0 -20px 60px #12a39a33,0 30px 60px -30px #0b3b3c55;display:grid;place-items:center}
+.odo-circle svg{width:64%;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.odo-smile{stroke:var(--o-ink);stroke-width:7}
+.odo-teeth{fill:#fff;stroke:var(--o-ink);stroke-width:4}
+.odo-gap{stroke:var(--o-line);stroke-width:3}
+.odo-float{position:absolute;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 18px 40px -16px #0b3b3c55;font-size:13px;color:var(--o-mute);display:grid;gap:2px}
+.odo-float b{color:var(--o-ink);font-size:17px}
+.odo-f1{left:-4%;top:14%}
+.odo-f2{right:-2%;bottom:10%}
+.odo-f2 small{font-size:12px}
+.odo-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2BC48A;margin-right:6px;box-shadow:0 0 0 4px #2bc48a33}
+.odo-stars{color:#F2B33D;letter-spacing:2px}
+.odo-pain{background:var(--o-ink);color:#E8F3F2;padding:80px 0}
+.odo-pain h2{font-size:clamp(28px,3.6vw,42px);margin-bottom:32px;color:#fff}
+.odo-pain ul{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:32px}
+.odo-pain li{background:#ffffff0f;border:1px solid #ffffff1f;border-radius:16px;padding:20px 22px 20px 52px;position:relative;font-size:18px}
+.odo-pain li:before{content:'';position:absolute;left:22px;top:27px;width:14px;height:14px;border-radius:50%;border:3px solid var(--o-teal)}
+.odo-pain p{font-size:19px;max-width:40em;color:#B5D3D1}
+.odo-sec{padding:96px 0}
+.odo-soft{background:var(--o-sand)}
+.odo-head{display:grid;grid-template-columns:1fr 1fr;gap:16px 48px;align-items:end;margin-bottom:48px}
+.odo-head h2{font-size:clamp(30px,4vw,48px)}
+.odo-head p{color:var(--o-mute)}
+.odo-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.odo-cards article{border:1px solid var(--o-line);border-radius:22px;padding:28px 24px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s,box-shadow .2s}
+.odo-cards article:hover{border-color:var(--o-teal);box-shadow:0 20px 40px -24px #12a39a66}
+.odo-cards h3{font-size:22px}
+.odo-cards p{color:var(--o-mute);font-size:16px;flex:1}
+.odo-cards dl{display:grid;gap:10px;border-top:1px solid var(--o-line);padding-top:14px;font-size:14px}
+.odo-cards dt{font-weight:700;color:var(--o-teal-d);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.odo-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.odo-steps li{background:#fff;border-radius:22px;padding:30px 28px;box-shadow:0 1px 0 var(--o-line)}
+.odo-steps span{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--o-mint);color:var(--o-teal-d);font-weight:800;margin-bottom:18px}
+.odo-steps h3{font-size:21px;margin-bottom:8px}
+.odo-steps p{color:var(--o-mute);font-size:16px}
+.odo-team{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:center}
+.odo-team h2{font-size:clamp(30px,4vw,44px);margin-bottom:16px}
+.odo-team p{color:var(--o-mute);max-width:36em}
+.odo-photo{aspect-ratio:4/5;border-radius:160px 160px 24px 24px;background:linear-gradient(160deg,#BFE6E2,#12A39A);display:grid;place-items:center;color:#ffffffcc;font-size:64px;font-weight:800}
+.ex-odo .odo-cro{margin-top:18px;font-size:14px;border-left:3px solid var(--o-teal);padding-left:12px}
+.odo-quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.odo-quotes figure{background:#fff;border-radius:22px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.odo-quotes blockquote{font-size:18px;font-weight:500;line-height:1.5}
+.odo-quotes figcaption{font-size:14px;color:var(--o-mute);font-weight:600}
+.odo-split{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.odo-head-col{grid-template-columns:1fr;align-content:start}
+.odo-faq details{border-bottom:1px solid var(--o-line)}
+.odo-faq details:first-child{border-top:1px solid var(--o-line)}
+.odo-faq summary{cursor:pointer;list-style:none;padding:22px 36px 22px 0;font-weight:700;font-size:18px;position:relative}
+.odo-faq summary::-webkit-details-marker{display:none}
+.odo-faq summary:after{content:'+';position:absolute;right:4px;top:16px;font-size:26px;color:var(--o-teal);transition:transform .2s}
+.odo-faq details[open] summary:after{transform:rotate(45deg)}
+.odo-faq p{color:var(--o-mute);padding-bottom:22px;max-width:36em}
+.odo-cta{background:var(--o-teal);color:#fff;padding:72px 0}
+.odo-cta-in{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.odo-cta h2{font-size:clamp(28px,3.8vw,44px);max-width:16em;margin-bottom:10px}
+.odo-cta p{color:#DFF5F3}
+.odo-float-wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:80;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff!important;display:grid;place-items:center;box-shadow:0 12px 28px -8px #0006}
+@media(max-width:960px){.odo-cards{grid-template-columns:repeat(2,1fr)}.odo-hero-grid{grid-template-columns:1fr}.odo-art{max-width:380px}.odo-team{grid-template-columns:220px 1fr;gap:32px}}
+@media(max-width:720px){.odo-top nav{display:none}.odo-top{top:52px}.odo-hero{padding:44px 0 64px}.odo-lead{font-size:17px}.ex-odo .odo-hero .odo-btn{width:100%;justify-content:center}.odo-pain ul,.odo-steps,.odo-quotes,.odo-head,.odo-split{grid-template-columns:1fr}.odo-cards{grid-template-columns:1fr}.odo-sec{padding:68px 0}.odo-team{grid-template-columns:1fr}.odo-photo{max-width:220px}.odo-art{max-width:320px}.odo-f1{left:0}.odo-f2{right:0}.odo-cta .odo-btn{width:100%;justify-content:center}}
