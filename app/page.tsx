@@ -59,7 +59,7 @@ export default function Home() {
 
     <header className="top"><div className="wrap top-in">
       <a href="#inicio" className="logo" aria-label="PC Pages, início"><PcPagesLogo /></a>
-      <nav aria-label="Navegação principal"><a href="#anatomia">Como a página vende</a><a href="#trabalhos">Trabalhos</a><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a></nav>
+      <nav aria-label="Navegação principal"><a href="#anatomia">Como a página vende</a><a href="#trabalhos">Trabalhos</a><a href="#planos">Planos</a><Link href="/sistemas">Sistemas</Link><a href="#duvidas">Dúvidas</a></nav>
       <a className="btn btn-sm" href={whatsapp} target="_blank" rel="noopener noreferrer" data-track="whatsapp-nav">Pedir orçamento</a>
     </div></header>
 
@@ -157,6 +157,11 @@ export default function Home() {
         </dl>
         <a className="quiet" href="https://github.com/devpedrocrisostomo" target="_blank" rel="noopener noreferrer">Ver meu GitHub</a>
       </div>
+    </div></section>
+
+    <section className="block ink sys-teaser"><div className="wrap closing-in">
+      <div><h2>Também faço sistemas.</h2><p className="sys-teaser-p">Cardápio digital, painel de gestão, sistema de atendimento e automações. Menos planilha, mais controle da operação.</p></div>
+      <Link className="btn btn-lg" href="/sistemas" data-track="home-sistemas">Ver sistemas e demonstrações <Arrow size={18} /></Link>
     </div></section>
 
     <section className="block line-top" id="duvidas"><div className="wrap split">

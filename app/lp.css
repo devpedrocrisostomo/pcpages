@@ -303,3 +303,8 @@
 .ex-open{display:inline-flex;align-items:center;gap:6px;color:var(--gema);font-weight:700;font-size:15px;padding:6px 6px 0}
 @media(max-width:960px){.ex-cards{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.ex-cards{grid-template-columns:1fr}.ex-prev{aspect-ratio:16/7}.ex-head{margin-top:64px}}
+
+/* chamada para a página de sistemas */
+.lp .sys-teaser{padding:88px 0}
+.lp .sys-teaser h2{max-width:12em}
+.lp .sys-teaser-p{color:#9BAABC;margin-top:16px;max-width:34em;font-size:18px}
